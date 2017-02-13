@@ -1,16 +1,18 @@
-# Target Audience
+# Section 2: Audience, Platform, and Marketing
+
+## Target Audience
 
 This game is intended for gamers of all ages who enjoy puzzling sidescrollers and retro graphics.
 
-# Platform
+## Platform
 
 This game is designed to be played on a PC.
 
-# System Requirements
+## System Requirements
 
 
-# Top Performers
+## Top Performers
 
-# Feature Comparison
+## Feature Comparison
 
-# Sales Expectations
+## Sales Expectations
