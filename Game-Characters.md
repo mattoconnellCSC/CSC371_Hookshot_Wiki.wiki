@@ -1,6 +1,6 @@
-# Section 6.0: Game Characters
+# Section 5.0: Game Characters
 
-## 6.1: Main Character
+## 5.1: Main Character
 
 ###Player
 ####Size:
@@ -11,7 +11,7 @@
    Right Stick aims whichever hook-shot is available, if any.
    Left and Right Trigger presses fire left and right hook-shots, respectively. Releases release the hook-shot.
 
-## 6.2: Enemies
+## 5.2: Enemies
 
 ###Blob
 ####Size:
