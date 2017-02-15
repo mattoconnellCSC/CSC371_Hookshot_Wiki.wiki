@@ -1,4 +1,4 @@
-# Section 9.0: Media List
+# Section 8.0: Media List
 
 This document outlines all visual and audio assets that are needed to complete the game.
 
