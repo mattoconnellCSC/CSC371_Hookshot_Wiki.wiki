@@ -6,7 +6,7 @@
 
 [3.0 - Audience, Platform, and Marketing](https://github.com/mattoconnellCSC/CSC371_Hookshot_Wiki/wiki/Audience,-Platform,-and-Marketing)
 
-5.0 - Gameplay
+[5.0 - Gameplay](https://github.com/mattoconnellCSC/CSC371_Hookshot_Wiki/wiki/Gameplay)
 
 6.0 - Game Characters
 
