@@ -8,7 +8,7 @@
 
 [5.0 - Gameplay](https://github.com/mattoconnellCSC/CSC371_Hookshot_Wiki/wiki/Gameplay)
 
-6.0 - Game Characters
+[6.0 - Game Characters](https://github.com/mattoconnellCSC/CSC371_Hookshot_Wiki/wiki/Game-Characters)
 
 7.0 - Story
 
