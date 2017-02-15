@@ -1,4 +1,4 @@
-# 6: Game Characters
+# Section 6.0: Game Characters
 
 ## 6.1: Main Character
 
