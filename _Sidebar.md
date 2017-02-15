@@ -2,7 +2,7 @@
 
 1.0 - Design History
 
-2.0 - Vision Statement
+[2.0 - Vision Statement](https://github.com/mattoconnellCSC/CSC371_Hookshot_Wiki/wiki/Vision-Statement)
 
 3.0 - Audience, Platform, and Marketing
 
