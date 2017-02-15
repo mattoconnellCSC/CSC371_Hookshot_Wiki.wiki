@@ -1,4 +1,4 @@
-# Section 3: Audience, Platform, and Marketing
+# Section 3.0: Audience, Platform, and Marketing
 
 ## 3.1: Target Audience
 
