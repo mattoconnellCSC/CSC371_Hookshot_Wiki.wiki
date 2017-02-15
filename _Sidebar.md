@@ -10,8 +10,8 @@
 
 [6.0 - Game Characters](https://github.com/mattoconnellCSC/CSC371_Hookshot_Wiki/wiki/Game-Characters)
 
-7.0 - Story
+[7.0 - Story](https://github.com/mattoconnellCSC/CSC371_Hookshot_Wiki/wiki/Story)
 
-8.0 - The Game World
+[8.0 - The Game World](https://github.com/mattoconnellCSC/CSC371_Hookshot_Wiki/wiki/The-Game-World)
 
-9.0 - Media List
+[9.0 - Media List](https://github.com/mattoconnellCSC/CSC371_Hookshot_Wiki/wiki/Media-List)
