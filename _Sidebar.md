@@ -1,4 +1,4 @@
-Home
+[Home](https://github.com/mattoconnellCSC/CSC371_Hookshot_Wiki/wiki)
 
 1.0 - Design History
 
