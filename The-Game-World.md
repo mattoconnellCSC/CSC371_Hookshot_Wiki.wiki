@@ -36,4 +36,6 @@ There is currently no implementation of a Day/Night cycle or the effect of time 
 
 ## 8.9: Physics
 
-## 8.11: Society/Culture
+Physics usage is the basis of this game and its core mechanics. Gravity will be applied to all moving characters (Player, AI enemies), and the usage of conservation of momentum to carry the player through a swing of his hookshot onto a platform, for instance.
+
+Player impacts will hopefully be fully implemented in the final project, and mass of objects will directly impact their inertia and movement speeds.
