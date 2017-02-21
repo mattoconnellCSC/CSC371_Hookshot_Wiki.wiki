@@ -1,10 +1,10 @@
 # Sprint 1
 
 ### Animation:
-* Animate Main Character
+* Animate Main Character (DONE)
 
 ### Program Hookshot Projectile
-* Add "Projectile" variable to Player Class
+* Add "Projectile" variable to Player Class (DONE)
 * Return to player if no collision after some distance
 * Cling to surface if collision occurs
 * Player restricted to radius if hookshot clings to surface
